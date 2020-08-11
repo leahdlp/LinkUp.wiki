@@ -17,6 +17,7 @@
 |---|---|---|
 | `id` | integer | not null, primary key  |
 | `name` | string | not null, indexed, unique  |
+| `category` | string |  |
 | `creator_id` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -45,6 +46,7 @@
 | `date` | datetime | not null, indexed |
 | `time` | datetime | not null, indexed |
 | `location` | string | not null, indexed |
+| `category` | string |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
   * `group_id` references `groups`
