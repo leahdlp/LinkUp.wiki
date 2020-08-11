@@ -8,19 +8,20 @@
 | `session_token` | string | not null, indexed, unique  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-  * index on [:user_id, :group_id], unique: true
-  * index on [:user_id, :group_id], unique: true
+  * index on `:username, unique: true`
+  * index on `:email, unique: true`
+  * index on `:session_token, unique: true`
 
 ## Groups
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
 | `name` | string | not null, indexed, unique  |
-| `creator_id` | integer | not null, indexed, unique |
+| `creator_id` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-  * group_id references groups
-  * user_id references users
+  * index on `:name, unique: true`
+  * `creator_id` references `groups`
 
 ## Members
 |**column name**|**data type**|**details**|
@@ -30,36 +31,48 @@
 | `user_id` | integer | not null, foreign_key, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-  * group_id references groups
-  * user_id references users
-  * index on [:user_id, :group_id], unique: true
+  * `group_id` references groups
+  * `user_id` references users
+  * index on `[:user_id, :group_id], unique: true`
 
 ## Events
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
-| `name` | string | not null, indexed, unique |
-| `group_id` | integer | not null, foreign_key, indexed, unique |
-| `creator_id` | integer | not null, foreign_key, indexed, unique |
-| `date` | datetime | not null |
-| `time` | datetime | not null |
-| `location` | string | not null |
+| `name` | string | not null, indexed  |
+| `group_id` | integer | not null, foreign_key, indexed |
+| `creator_id` | integer | not null, foreign_key, indexed |
+| `date` | datetime | not null, indexed |
+| `time` | datetime | not null, indexed |
+| `location` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+  * `group_id` references `groups`
+  * `creator_id` references `users`
+  * index on `[:name, :group_id, :date, :time, :location], unique: true`
 
 ## Attendees
 |**column name**|**data type**|**details**|
 |---|---|---|
-| id | integer | not null, primary key  |
-| name | string | not null, indexed, unique  |
-| creator_id | integer | not null, indexed, unique |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| `id` | integer | not null, primary key  |
+| `name` | string | not null, indexed, unique  |
+| `event_id` | integer | not null, indexed, unique |
+| `creator_id` | integer | not null, indexed, unique |
+| `attendee_id` | integer | not null, indexed, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+  * `event_id` references `events`
+  * `creator_id` references `users`
+  * `attendee_id` references `users`
+  * index on `[:event_id, :creator_id], unique: true`
+  * index on `[:event_id, :attendee_id], unique: true`
 
 ## Calendar (joins between users and events)
-||**column name**|**data type**|**details**|
+|**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
 | `event_id` | integer | not null, foreign key, indexed, unique  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+  * `event_id` references `events`
+  * index on `:event_id, unique: true`
