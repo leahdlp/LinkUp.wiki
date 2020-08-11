@@ -76,5 +76,5 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
   * `event_id` references `events`
-  * `group_id` references 'groups'
+  * `group_id` references `groups`
   * index on `:event_id, unique: true`
