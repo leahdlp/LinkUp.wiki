@@ -1,3 +1,5 @@
+LinkUp, a Meetup clone, is a platform for finding and building local communities; which allows users to start/join groups and events in order to meet new people, learn new things, find support, get out of their comfort zones, and pursue their passions, with others.
+
 ## 1. Hosting on Heroku (0.5 Days)
 ## 2. User Auth (2 Days)
   * Users can sign up, sign in, and sign out
