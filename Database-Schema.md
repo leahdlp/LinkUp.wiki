@@ -67,7 +67,7 @@
   * index on `[:event_id, :creator_id], unique: true`
   * index on `[:event_id, :attendee_id], unique: true`
 
-## Calendar (joins between users and events)
+## Calendars
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
