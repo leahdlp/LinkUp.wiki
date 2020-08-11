@@ -71,8 +71,10 @@
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
-| `event_id` | integer | not null, foreign key, indexed, unique  |
+| `event_id` | integer | not null, foreign key, indexed, unique |
+| `group_id` | integer | not null, foreign key, indexed, unique  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
   * `event_id` references `events`
+  * 'group_id' references 'groups'
   * index on `:event_id, unique: true`
