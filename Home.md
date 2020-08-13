@@ -1,6 +1,6 @@
 Welcome to the LinkUp wiki!
 
-[LinkUp Live Demo](https://github.com/leahdlp/LinkUp/wiki/Home)
+[LinkUp Live](https://github.com/leahdlp/LinkUp/wiki/Home)
 * [MVP List](https://github.com/leahdlp/LinkUp/wiki/MVP-List)
 * [Schema](https://github.com/leahdlp/LinkUp/wiki/Database-Schema)
 * [Sample State](https://github.com/leahdlp/LinkUp/wiki/Sample-State)
