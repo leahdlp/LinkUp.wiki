@@ -1,8 +1,48 @@
 Our components are organized as follows: 
 * `Root`
     * `App`
-        * `Component1`
-        * `Component2`
-        * `Component3`
+        * `NavBar`
+        * (main component)
+        * `Footer`
         * ...
 ***
+* `/`
+    * `splash`
+* `/login`
+    * `SessionForm`
+* `/signup`
+    * `SessionForm`
+* `/feed`
+    * `GroupIndex`
+        * `GroupIndexItem`
+    * `EventIndex`
+        * `EventIndexItem`
+* `/groups/:groupId`
+    * `GroupShow`
+    * `MembersIndex`
+        * `MembersIndexItem`
+    * `EventIndex`
+        * `EventIndexItem`
+    * `CalendarShow`
+    * `PhotosIndex`
+        * `PhotosIndexItem`
+* `/groups/:groupId/edit`
+    * `GroupForm`
+* `/:groupName/members`
+    * `MembersIndex`
+        * `MembersIndexItem`
+* `/:groupName/members/:id`
+    * `ProfileComponent`
+        * `ProfileItem`
+    * `GroupsIndex`
+        * `GroupsIndexItem`
+* `/events/:eventId`
+    * `EventShow`
+    * `AttendeesIndex`
+        * `AttendeesIndexItem`
+    * `CalendarShow` 
+* `/events/:eventId/edit`
+    * `EventForm`
+* `/:eventName/attendees`
+    * `AttendeesIndex`
+        * `AttendeesIndexItem`
