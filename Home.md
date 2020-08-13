@@ -1,5 +1,6 @@
 Welcome to the LinkUp wiki!
 
+# LinkUp Design Documents #
 [LinkUp Live](https://github.com/leahdlp/LinkUp/wiki/Home)
 * [MVP List](https://github.com/leahdlp/LinkUp/wiki/MVP-List)
 * [Schema](https://github.com/leahdlp/LinkUp/wiki/Database-Schema)
