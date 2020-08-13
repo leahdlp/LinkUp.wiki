@@ -1,4 +1,4 @@
-## Users
+## `users`
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
@@ -13,7 +13,7 @@
   * index on `:email, unique: true`
   * index on `:session_token, unique: true`
 
-## Groups
+## `groups`
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
@@ -25,7 +25,7 @@
   * index on `:name, unique: true`
   * `creator_id` references `groups`
 
-## Members
+## `members`
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
@@ -37,7 +37,7 @@
   * `user_id` references users
   * index on `[:user_id, :group_id], unique: true`
 
-## Events
+## `events`
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
@@ -53,7 +53,7 @@
   * `creator_id` references `users`
   * index on `[:name, :group_id, :date, :time, :location], unique: true`
 
-## Attendees
+## `attendees`
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
@@ -68,7 +68,7 @@
   * index on `[:event_id, :creator_id], unique: true`
   * index on `[:event_id, :attendee_id], unique: true`
 
-## Calendars
+## `calendars`
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
@@ -80,7 +80,7 @@
   * `group_id` references `groups`
   * index on `:event_id, unique: true`
 
-## Locations
+## `locations`
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
@@ -90,7 +90,7 @@
 | `updated_at` | datetime | not null |
   * index on `[:city, :state], unique: true`
 
-## Categories
+## `categories`
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
