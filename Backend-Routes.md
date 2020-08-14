@@ -11,8 +11,6 @@
 * `DELETE /api/groups/:id` - delete a group
 
 ### `Members` ###
-* `GET /api/members` - returns a list of members for a specific group all linking to user show pages
-* `GET /api/members/:id` - returns user information including groups that they are members of and personal information
 * `POST /api/members` - join a group
 * `DELETE /api/members/:id` - leave a group
 
@@ -24,7 +22,6 @@
 * `DELETE /api/events/:id` - delete a group
 
 ### `Attendees` ###
-* `GET /api/attendees` - returns a list of attendees for specific event all linking to user show pages
 * `POST /api/attendees` - RSVP for an event
 * `DELETE /api/attendees/:id` - un-RSVP for an event
 
