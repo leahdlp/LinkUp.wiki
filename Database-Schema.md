@@ -57,7 +57,6 @@
 |**column name**|**data type**|**details**|
 |---|---|---|
 | `id` | integer | not null, primary key  |
-| `name` | string | not null, indexed, unique  |
 | `event_id` | integer | not null, indexed, unique |
 | `attendee_id` | integer | not null, indexed, unique |
 | `created_at` | datetime | not null |
