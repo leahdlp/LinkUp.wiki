@@ -18,7 +18,8 @@
 |---|---|---|
 | `id` | integer | not null, primary key  |
 | `name` | string | not null, indexed, unique  |
-| `category_id` | string |  |
+| `category_id` | integer |  |
+| `location_id` | integer |  |
 | `creator_id` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
