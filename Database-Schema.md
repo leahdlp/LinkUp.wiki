@@ -25,6 +25,8 @@
 | `updated_at` | datetime | not null |
   * index on `:name, unique: true`
   * `creator_id` references `groups`
+  * `category_id` references `categories`
+  * `location_id` references `locations`
 
 ## `members`
 |**column name**|**data type**|**details**|
@@ -47,7 +49,7 @@
 | `creator_id` | integer | not null, foreign_key, indexed |
 | `date` | datetime | not null, indexed |
 | `time` | datetime | not null, indexed |
-| `location_id` | string | not null, indexed |
+| `location_id` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
   * `group_id` references `groups`
