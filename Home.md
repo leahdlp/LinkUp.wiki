@@ -1,7 +1,7 @@
 Welcome to the LinkUp wiki!
 
 # LinkUp Design Documents #
-[LinkUp Live](https://github.com/leahdlp/LinkUp/wiki/Home)
+[LinkUp Live](https://link-ups.herokuapp.com/#/)
 * [MVP List](https://github.com/leahdlp/LinkUp/wiki/MVP-List)
 * [Schema](https://github.com/leahdlp/LinkUp/wiki/Database-Schema)
 * [Sample State](https://github.com/leahdlp/LinkUp/wiki/Sample-State)
