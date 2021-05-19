@@ -4,7 +4,7 @@ LinkUp, a Meetup clone, is a platform for finding and building local communities
 ## 2. User Auth (2 Days)
   * Users can sign up, sign in, and sign out
   * Users can use a demo login to try the site
-  * Users can't user certain features without logging in (creating and RSVPing for events, joining groups, etc.)
+  * Users can't use certain features without logging in (creating and RSVPing for events, joining groups, etc.)
 ## 3. Groups and Joining Groups (CRUD) (2 Days)
   * Users can create, read, update, and delete groups
   * Users can join groups
